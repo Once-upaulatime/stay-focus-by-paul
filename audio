@@ -1,0 +1,5 @@
+const soundSources = {
+    rain: './audio/Rain Water Dripping Softly.mp3', 
+    wind: './audio/Windy Forrest.mp3',          
+    fire: './audio/Daytime Forrest Bonfire.mp3'    
+};
